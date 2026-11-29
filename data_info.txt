@@ -1,0 +1,3 @@
+Dataset: UCI SMS Spam Collection Dataset
+Source Link: https://archive.ics.uci.edu/dataset/228/sms+spam+collection
+Columns: label (ham/spam), message (raw SMS text)
