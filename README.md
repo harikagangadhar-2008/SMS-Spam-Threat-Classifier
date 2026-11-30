@@ -21,7 +21,7 @@ Unsolicited promotional SMS messages and smishing (SMS phishing) links pose majo
 - **Performance:** Achieved >98% Accuracy and ~0.95+ Spam F1-Score with strong ROC-AUC separation on unseen test data.
 
 ## Repository Structure
-- data/ – Dataset source link and column documentation (`dataset_info.txt`).
+- data/ – Dataset source link and column documentation (data_info.txt).
 - notebooks/ – Step-by-step Jupyter/Colab notebooks (EDA, Preprocessing, Modeling).
 - src/ – Streamlit web application (app.py) and serialized model (sms_spam_model.pkl).
 - docs/ – Final project report (PDF) and presentation slides (PPT).
